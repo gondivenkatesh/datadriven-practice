@@ -8,3 +8,6 @@ def find_missing_ranges(nums: list, lower: int, upper: int) -> list:
    if start <= upper :
       result.append([start,upper])
    return result 
+
+
+    
