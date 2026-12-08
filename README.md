@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/likely_cloud_6280), commit
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [All Told](./practice/python/all-told) | Python | Easy | 2026-12-08 |
 | [Against the Grain](./practice/python/against-the-grain) | Python | Medium | 2026-12-07 |
 | [Absent Without Leave](./practice/python/absent-without-leave) | Python | Hard | 2026-12-07 |
 
